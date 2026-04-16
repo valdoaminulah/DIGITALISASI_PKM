@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PKM POLIJE - Edit Mahasiswa</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+    <style>
+        @keyframes fadeInScale {
+            from { opacity: 0; transform: scale(0.99); }
+            to { opacity: 1; transform: scale(1); }
+        }
+        .animate-subtle { animation: fadeInScale 0.4s ease-out forwards; }
+        
+        .input-focus {
+            transition: all 0.3s ease;
+        }
+        .input-focus:focus {
+            background: white !important;
+            border-color: #3b82f6 !important;
+            box-shadow: 0 4px 12px rgba(59, 130, 246, 0.05);
+        }
+    </style>
+</head>
+<body class="bg-slate-50 font-sans text-slate-700 min-h-screen flex items-center justify-center p-6">
+
+    <div class="w-full max-w-4xl animate-subtle">
+        
+        <div class="flex flex-col md:flex-row md:items-center justify-between mb-6 gap-4 px-2">
+            <div>
+                <h2 class="text-2xl font-extrabold text-slate-800 tracking-tight">Edit Data Mahasiswa</h2>
+                <p class="text-xs text-slate-500 font-medium italic">Perbarui informasi profil mahasiswa peserta PKM</p>
+            </div>
+            <a href="javascript:history.back()" class="flex items-center gap-2 text-sm font-bold text-slate-400 hover:text-blue-600 transition-all group">
+                <i class="fa-solid fa-arrow-left group-hover:-translate-x-1 transition-transform"></i> Kembali
+            </a>
+        </div>
+
+        <div class="bg-white border border-slate-200 rounded-[2.5rem] shadow-2xl shadow-slate-200/60 overflow-hidden">
+            <div class="p-8 md:p-12">
+                <form action="#" class="space-y-8">
+                    
+                    <div class="grid grid-cols-1 md:grid-cols-2 gap-x-10 gap-y-6">
+                        
+                        <div class="space-y-1.5">
+                            <label class="text-[10px] font-bold text-slate-400 uppercase tracking-[0.2em] ml-1">Nama</label>
+                            <input type="text" value="Nama Mahasiswa..." class="input-focus w-full px-5 py-3.5 bg-slate-50 border border-slate-200 rounded-2xl text-sm outline-none font-medium">
+                        </div>
+
+                        <div class="space-y-1.5">
+                            <label class="text-[10px] font-bold text-slate-400 uppercase tracking-[0.2em] ml-1">NIM</label>
+                            <input type="text" value="E41xxxxxx" class="input-focus w-full px-5 py-3.5 bg-slate-50 border border-slate-200 rounded-2xl text-sm outline-none font-medium">
+                        </div>
+
+                        <div class="space-y-1.5">
+                            <label class="text-[10px] font-bold text-slate-400 uppercase tracking-[0.2em] ml-1">Email</label>
+                            <input type="email" placeholder="mahasiswa@polije.ac.id" class="input-focus w-full px-5 py-3.5 bg-slate-50 border border-slate-200 rounded-2xl text-sm outline-none">
+                        </div>
+
+                        <div class="space-y-1.5">
+                            <label class="text-[10px] font-bold text-slate-400 uppercase tracking-[0.2em] ml-1">No. Whatsapp</label>
+                            <input type="tel" placeholder="08xxxxxxxxx" class="input-focus w-full px-5 py-3.5 bg-slate-50 border border-slate-200 rounded-2xl text-sm outline-none">
+                        </div>
+
+                        <div class="space-y-1.5">
+                            <label class="text-[10px] font-bold text-slate-400 uppercase tracking-[0.2em] ml-1">Jurusan</label>
+                            <input type="text" placeholder="Teknologi Informasi" class="input-focus w-full px-5 py-3.5 bg-slate-50 border border-slate-200 rounded-2xl text-sm outline-none">
+                        </div>
+
+                        <div class="space-y-1.5">
+                            <label class="text-[10px] font-bold text-slate-400 uppercase tracking-[0.2em] ml-1">Program Studi</label>
+                            <input type="text" placeholder="Teknik Informatika" class="input-focus w-full px-5 py-3.5 bg-slate-50 border border-slate-200 rounded-2xl text-sm outline-none">
+                        </div>
+
+                        <div class="space-y-1.5">
+                            <label class="text-[10px] font-bold text-slate-400 uppercase tracking-[0.2em] ml-1">Angkatan</label>
+                            <input type="number" placeholder="2023" class="input-focus w-full px-5 py-3.5 bg-slate-50 border border-slate-200 rounded-2xl text-sm outline-none">
+                        </div>
+
+                    </div>
+
+                    <div class="flex items-center justify-end gap-4 pt-6 border-t border-slate-100">
+                        <button type="button" onclick="history.back()" class="px-8 py-3 bg-slate-100 text-slate-600 text-xs font-bold rounded-2xl hover:bg-slate-200 transition-all active:scale-95 shadow-sm">
+                            Batal
+                        </button>
+                        <button type="submit" class="px-8 py-3 bg-blue-600 text-white text-xs font-bold rounded-2xl hover:bg-blue-700 shadow-xl shadow-blue-100 transition-all active:scale-95 flex items-center gap-2">
+                            <i class="fa-solid fa-save"></i> Simpan Perubahan
+                        </button>
+                    </div>
+
+                </form>
+            </div>
+        </div>
+        
+        <p class="text-center mt-8 text-[10px] text-slate-400 font-medium uppercase tracking-[0.3em]">PKM POLIJE &bull; Student Management</p>
+    </div>
+
+</body>
+</html>

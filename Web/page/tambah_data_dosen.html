@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PKM POLIJE - Input Dosen</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+    <style>
+        @keyframes fadeInScale {
+            from { opacity: 0; transform: scale(0.99); }
+            to { opacity: 1; transform: scale(1); }
+        }
+        .animate-subtle { animation: fadeInScale 0.4s ease-out forwards; }
+        
+        .input-focus {
+            transition: all 0.3s ease;
+        }
+        .input-focus:focus {
+            background: white !important;
+            border-color: #3b82f6 !important;
+            box-shadow: 0 4px 12px rgba(59, 130, 246, 0.05);
+        }
+    </style>
+</head>
+<body class="bg-slate-50 font-sans text-slate-700 min-h-screen flex items-center justify-center p-6">
+
+    <div class="w-full max-w-4xl animate-subtle">
+        
+        <div class="flex flex-col md:flex-row md:items-center justify-between mb-6 gap-4 px-2">
+            <div>
+                <h2 class="text-2xl font-extrabold text-slate-800 tracking-tight">Input Data Dosen</h2>
+                <p class="text-xs text-slate-500 font-medium">Lengkapi informasi dosen pembimbing PKM</p>
+            </div>
+            <a href="javascript:history.back()" class="flex items-center gap-2 text-sm font-bold text-slate-400 hover:text-blue-600 transition-all group">
+                <i class="fa-solid fa-arrow-left group-hover:-translate-x-1 transition-transform"></i> Kembali ke Daftar
+            </a>
+        </div>
+
+        <div class="bg-white border border-slate-200 rounded-[2.5rem] shadow-2xl shadow-slate-200/60 overflow-hidden">
+            <div class="p-8 md:p-12">
+                <form action="#" class="space-y-6">
+                    
+                    <div class="space-y-1.5">
+                        <label class="text-[10px] font-bold text-slate-400 uppercase tracking-[0.2em] ml-1">Pas Foto Dosen</label>
+                        <input type="file" class="block w-full text-xs text-slate-500 file:mr-4 file:py-2.5 file:px-6 file:rounded-xl file:border-0 file:text-xs file:font-bold file:bg-slate-800 file:text-white hover:file:bg-blue-600 transition-all cursor-pointer bg-slate-50 border border-slate-200 rounded-2xl p-1.5 shadow-sm">
+                    </div>
+
+                    <div class="grid grid-cols-1 md:grid-cols-2 gap-x-8 gap-y-5">
+                        
+                        <div class="space-y-1.5">
+                            <label class="text-[10px] font-bold text-slate-400 uppercase tracking-[0.2em] ml-1">Nama Lengkap</label>
+                            <input type="text" placeholder="Contoh: Dr. John Doe, M.T." class="input-focus w-full px-5 py-3 bg-slate-50 border border-slate-200 rounded-2xl text-sm outline-none placeholder:text-slate-300">
+                        </div>
+
+                        <div class="space-y-1.5">
+                            <label class="text-[10px] font-bold text-slate-400 uppercase tracking-[0.2em] ml-1">NIP / NIDN</label>
+                            <input type="text" placeholder="Nomor Induk Pegawai" class="input-focus w-full px-5 py-3 bg-slate-50 border border-slate-200 rounded-2xl text-sm outline-none">
+                        </div>
+
+                        <div class="space-y-1.5">
+                            <label class="text-[10px] font-bold text-slate-400 uppercase tracking-[0.2em] ml-1">Jurusan</label>
+                            <select class="input-focus w-full px-5 py-3 bg-slate-50 border border-slate-200 rounded-2xl text-sm outline-none text-slate-500 appearance-none">
+                                <option value="">Pilih Jurusan</option>
+                                <option value="TI">Teknologi Informasi</option>
+                                <option value="TP">Teknologi Pertanian</option>
+                            </select>
+                        </div>
+
+                        <div class="space-y-1.5">
+                            <label class="text-[10px] font-bold text-slate-400 uppercase tracking-[0.2em] ml-1">WhatsApp</label>
+                            <input type="tel" placeholder="08..." class="input-focus w-full px-5 py-3 bg-slate-50 border border-slate-200 rounded-2xl text-sm outline-none">
+                        </div>
+
+                        <div class="space-y-1.5">
+                            <label class="text-[10px] font-bold text-slate-400 uppercase tracking-[0.2em] ml-1">Email Institusi</label>
+                            <input type="email" placeholder="nama@polije.ac.id" class="input-focus w-full px-5 py-3 bg-slate-50 border border-slate-200 rounded-2xl text-sm outline-none">
+                        </div>
+
+                        <div class="space-y-1.5">
+                            <label class="text-[10px] font-bold text-slate-400 uppercase tracking-[0.2em] ml-1">LinkedIn</label>
+                            <input type="url" placeholder="linkedin.com/in/username" class="input-focus w-full px-5 py-3 bg-slate-50 border border-slate-200 rounded-2xl text-sm outline-none">
+                        </div>
+
+                        <div class="space-y-1.5">
+                            <label class="text-[10px] font-bold text-slate-400 uppercase tracking-[0.2em] ml-1">Instagram</label>
+                            <input type="text" placeholder="@username" class="input-focus w-full px-5 py-3 bg-slate-50 border border-slate-200 rounded-2xl text-sm outline-none">
+                        </div>
+
+                        <div class="space-y-1.5">
+                            <label class="text-[10px] font-bold text-slate-400 uppercase tracking-[0.2em] ml-1">Facebook</label>
+                            <input type="text" placeholder="Nama Profil" class="input-focus w-full px-5 py-3 bg-slate-50 border border-slate-200 rounded-2xl text-sm outline-none">
+                        </div>
+
+                        <div class="md:col-span-2 space-y-1.5">
+                            <label class="text-[10px] font-bold text-slate-400 uppercase tracking-[0.2em] ml-1">Jumlah Riwayat Bimbingan</label>
+                            <input type="number" placeholder="0" class="input-focus w-full px-5 py-3 bg-slate-50 border border-slate-200 rounded-2xl text-sm outline-none">
+                        </div>
+                    </div>
+
+                    <div class="flex flex-col sm:flex-row items-center justify-between gap-4 pt-8 border-t border-slate-100">
+                        <button type="reset" class="text-xs font-bold text-slate-400 hover:text-rose-500 transition-colors uppercase tracking-widest">
+                            Bersihkan Input
+                        </button>
+                        
+                        <div class="flex items-center gap-3 w-full sm:w-auto">
+                            <a href="javascript:history.back()" class="flex-1 sm:flex-none text-center px-8 py-3 bg-slate-100 text-slate-600 text-xs font-bold rounded-2xl hover:bg-slate-200 transition-all active:scale-95">
+                                <i class="fa-solid fa-chevron-left mr-2 text-[10px]"></i> Kembali
+                            </a>
+                            <button type="submit" class="flex-1 sm:flex-none px-10 py-3 bg-blue-600 text-white text-xs font-bold rounded-2xl hover:bg-blue-700 shadow-xl shadow-blue-100 transition-all active:scale-95 flex items-center justify-center gap-2">
+                                <i class="fa-solid fa-floppy-disk"></i> Simpan Data
+                            </button>
+                        </div>
+                    </div>
+
+                </form>
+            </div>
+        </div>
+        
+        <p class="text-center mt-8 text-[10px] text-slate-400 font-medium uppercase tracking-[0.3em]">PKM Manajemen System &bull; POLIJE 2026</p>
+    </div>
+
+</body>
+</html>
